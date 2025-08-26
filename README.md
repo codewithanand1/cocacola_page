@@ -29,6 +29,5 @@ This is a **responsive CocaCola front page design** built with **HTML, CSS, . It
 ## 🛠 Tech Stack  
 - **HTML5**  
 - **CSS3** 
-- **JavaScript**  
 
 ---
